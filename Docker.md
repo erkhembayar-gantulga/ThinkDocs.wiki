@@ -2,7 +2,8 @@
 
 Docker is an open platform for developers and sysadmins to build, ship, and run distributed applications. 
 
-- ENTRYPOINT makes your dockerized application behave like a binary
+- `ENTRYPOINT` makes your dockerized application behave like a binary
+
 
 ## Docker file best practices
 
@@ -27,6 +28,7 @@ RUN apt-get update && apt-get install -y \
 ```
 
 10. Use your own base images
+
 
 
 ## Some other suggestions or ideas
