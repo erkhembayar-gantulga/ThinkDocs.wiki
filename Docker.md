@@ -5,7 +5,7 @@ Docker is an open platform for developers and sysadmins to build, ship, and run 
 - `ENTRYPOINT` makes your dockerized application behave like a binary
 
 
-## Docker file best practices
+### Docker file best practices
 
 1. Keep common instructions at the top of the Dockerfile to utilize the cache.
 2. Always pass `-t` to tag the resulting image.
@@ -31,7 +31,7 @@ RUN apt-get update && apt-get install -y \
 
 
 
-## Some other suggestions or ideas
+### Some other suggestions or ideas
 
 1. Only run one process per container 
 2. Treat containers at the same level as processes and not as machines.
