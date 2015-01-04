@@ -35,8 +35,7 @@ RUN apt-get update && apt-get install -y \
 
 1. Only run one process per container 
 2. Treat containers at the same level as processes and not as machines.
-
-
+3. Think of each container as providing a separate service. This will help with future scalability concerns.
 
 
 ### References:
